@@ -10,6 +10,8 @@ Terminal tool for batch-downloading and streaming anime from [AnimePahe](https:/
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
+> **Want this on Android?** [pahebatcher_mobile](https://github.com/smolfiddle/pahebatcher_mobile) is the Flutter port of this tool — batch downloads with segment-level resume, a watchlist check, and mpv streaming in an app. Grab the APK from its [latest release](https://github.com/smolfiddle/pahebatcher_mobile/releases/latest).
+
 ---
 
 ## Table of Contents
